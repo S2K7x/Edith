@@ -1,0 +1,15 @@
+.env
+.env.*
+secrets/
+captures/
+CLAUDE.local.md
+.claude/settings.local.json
+.DS_Store
+__pycache__/
+.venv/
+node_modules/
+build/
+DerivedData/
+xcuserdata/
+*.pcap
+*.pklg
